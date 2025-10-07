@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit your chats</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <p>Edit your chats: <%= chat._id %></p>
+    <p>This chat is sent from <b><%= chat.from %></b> to<b><%= chat.to %></b> </p>
+   
+   <form method="POST" action="/chats/<%= chat._id %>?_method=PUT" enctype="multipart/form-data"><br>
+    <input type="file" name="image" accept="image/*"><br><br>
+     <textarea class="chat" rows="2" cols="30" placeholder="Edit Name" id="from" name="from" required><%=chat.from%></textarea><br>
+    <textarea class="msg"  rows="14" cols="39" name="msg" required><%= chat.msg %></textarea><br>
+    <textarea class="chat" rows="2" cols="30" placeholder="Edit Receiver" name="to" required ><%=chat.to%></textarea><br>
+    <button  type="submit">reSubmit Chat</button><br>
+</form>
+<br><br>
+<a href="http://localhost:8080/chats">👈Back</a>
+
+</body>
+</html>

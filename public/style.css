@@ -1,0 +1,70 @@
+body{
+    margin-left:30px ;
+   
+}
+.chat{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 20px;
+    display: inline-block;
+    border: 0.5px solid black;
+    opacity: 0.5;
+    text-transform: lowercase;
+    box-shadow: 2px 2px 5px 1px;
+    
+}
+.chat:hover{
+    opacity: 1.0;
+    text-transform: uppercase;
+    box-shadow: 5px 5px 10px 2px
+   
+}
+.msg{
+ background-color: aqua;   
+ color: rgb(17, 26, 92);
+ padding: 5px 10px;
+ border-radius: 16px;
+}
+.dlt{
+    background-color: red;
+    border-color: chartreuse;
+    border-radius: 12px;
+}
+.edit{
+    background-color: rgb(92, 136, 158);
+    color: rgba(255, 255, 255, 0.92);
+    border-color: rgb(115, 0, 255);
+    border-radius: 12px;
+}
+.date{
+    padding: 5px;
+    border-left: 15px;
+    border-bottom-left-radius: 10px;
+    background-color: green;
+}
+.time{
+    padding-left: 15px;
+    /* color: blue; */
+    background-color: white;
+    border-top-left-radius: 15px;
+
+}
+.clrid{
+    background-color: brown;
+    color: whitesmoke;
+}
+.img{
+    padding-right: 20px;
+    transform: scale(1);
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+.img:hover{
+   transform:scaleY(2)
+}
+.receive{
+    margin-top: 0px;
+    padding-left: 60px;
+    
+}
